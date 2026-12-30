@@ -2,6 +2,11 @@
 
 想在 Gmail 里总结工作邮件，先打开那封邮件，看看右上角是哪一个账号。**把个人邮箱升级到 Pro，并不会改变公司的 Workspace 许可。** 已经付款的读者可以先去 [Google One](https://one.google.com/) 核对当前方案。
 
+| 按问题找文章 | 读完能做什么 |
+| --- | --- |
+| [选购 · 家里已经有 Google One，还要单独订阅吗？](./google-one-family.md) | 把家庭总开销与个人功能放在一起比较，先排除重复购买。 |
+| [排查 · Google One 显示 Pro，工作文档里却没有 Gemini？](./google-one-workspace.md) | 用一段虚构会议记录区分账号、功能入口和输出质量问题。 |
+
 [确定目标账号](#account) · [选择方案](#plans) · [开通方式](#order) · [三步验收](#check) · [排查问题](#help)
 
 <a id="account"></a>
@@ -73,3 +78,9 @@
 ---
 
 本文由第三方服务商 MuyuGPT 维护，与 Google 无官方隶属关系。我们会从自营商品订单获得收入。请勿公开订单凭证、邮箱或账户截图，不向他人提供密码、验证码或恢复代码。
+
+---
+
+[返回 MuyuGPT Labs 四款产品目录](https://github.com/MuyuGPT-Labs) · [反馈文档错误](https://github.com/MuyuGPT-Labs/gemini-subscription-guide/issues)
+
+核对日期 2026-12-30。套餐、适用地区及计费规则会变动，请以原服务商最新说明和本人账号显示为准。
